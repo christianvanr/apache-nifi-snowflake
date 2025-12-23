@@ -1,0 +1,5 @@
+docker build -t nifi-snowflake:2.27.2 .
+docker run -d --name nifi -p 8443:8443 nifi-snowflake:2.27.2
+docker logs nifi | grep -i snowflake
+
+todo : local volumes
